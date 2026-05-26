@@ -1,0 +1,5 @@
+.env
+otelcol-contrib.env
+*.log
+.DS_Store
+
